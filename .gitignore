@@ -1,0 +1,53 @@
+# Python & virtualno okruženje
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Podaci i baze (regeneriraju se kroz src/ingest i src/transform)
+data/raw/
+data/processed/*.db
+data/processed/*.db-shm
+data/processed/*.db-wal
+data/processed/*.sqlite
+data/processed/*.sqlite3
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+*.parquet
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tajne i okruženje
+.env
+.env.*
+!.env.example
+
+# LaTeX build artefakti (za docs/ ako koristiš LaTeX predložak)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+
+# Editori i OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+docs/ai_razgovori/
+prijava_moodle.txt
+PLAN_PROJEKTA.md
